@@ -194,4 +194,48 @@ Dikelola oleh `TrackSessionController::__invoke()`.
 - **Server**: Selalu jalankan `php artisan serve --host=0.0.0.0` untuk testing jaringan lokal.
 - **Database**: Pastikan MySQL di Laragon menyala sebelum membuka emulator.
 
+---
+
+## 🛠️ Tech Stack
+
+| Layer | Teknologi |
+|---|---|
+| **Backend Framework** | Laravel 12 |
+| **Admin Panel** | Filament v5 (3 panel: Admin, Developer, Tester) |
+| **Language** | PHP 8.3+, Kotlin |
+| **Database** | MySQL |
+| **Frontend** | Blade, Tailwind CSS, Vite |
+| **Android Client** | Kotlin, WebView, `UsageStatsManager`, Foreground Service |
+| **Auth** | Filament Auth, multi-panel guard |
+| **Version Control** | Git & GitHub |
+
+## 📚 Referensi
+
+| Referensi | Tautan |
+|---|:---:|
+| Laravel 12 Documentation | [Akses Docs](https://laravel.com/docs/12.x) |
+| Filament v5 Documentation | [Akses Docs](https://filamentphp.com/docs) |
+| Android `UsageStatsManager` | [Akses Docs](https://developer.android.com/reference/android/app/usage/UsageStatsManager) |
+| Android Foreground Services | [Akses Docs](https://developer.android.com/develop/background-work/services/foreground-services) |
+| Google Play Console — Closed Testing | [Akses Docs](https://support.google.com/googleplay/android-developer/answer/9845334) |
+| Kotlin Documentation | [Akses Docs](https://kotlinlang.org/docs/home.html) |
+
+---
+
+## 👨‍💻 Author
+
+**Athaulla Hafizh** — D-IV Teknik Informatika, Politeknik Negeri Malang
+
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:athaullahafizh@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/athaullahafizh/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=flat-square&logo=googlechrome&logoColor=white)](https://athfizh.github.io/portofolio-athaulla-hafizh/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/athfizh)
+
+---
+
+<div align="center">
+
+<sub>🎮 PlayTest ID — zero-friction testing, tracked automatically</sub>
+
+</div>
 
